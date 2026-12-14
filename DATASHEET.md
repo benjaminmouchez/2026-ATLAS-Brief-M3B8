@@ -6,8 +6,8 @@
 ---
 
 ## 1. Identification & Contexte Métier (Jour 1 — Cadrage C1)
-- **Auteur(s)** : *(À compléter)*
-- **Date de création / Dernière mise à jour** : *(À compléter)*
+- **Auteur(s)** : Mouchez Benjamin
+- **Date de création / Dernière mise à jour** : 14/12/2026
 - **Finalité métier** : Préparation multi-sources (3 laboratoires européens + 3 protocoles médicaux SOP) pour un futur modèle ML de pré-triage (`alerte_clinique`) et un assistant RAG Hybride d'aide au pré-diagnostic.
 - **Classification réglementaire** :
   - **RGPD** : Données de santé = données sensibles (**Article 9 RGPD**).
