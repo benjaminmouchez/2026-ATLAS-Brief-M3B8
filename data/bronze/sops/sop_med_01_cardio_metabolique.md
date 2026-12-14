@@ -1,0 +1,16 @@
+---
+id: SOP-MED-01
+version: "2026.1"
+date_effet: "2026-01-15"
+categorie: CARDIO_METABOLIQUE
+---
+# Pré-diagnostic cardio-métabolique
+
+## Article 1 : Calcul et Interprétation de l'Indice de Masse Corporelle (IMC)
+L'Indice de Masse Corporelle (IMC) constitue le premier indicateur de dépistage métabolique de la clinique. Il est calculé à partir des mesures standardisées selon la formule IMC = poids_kg / (taille_m * taille_m). Une valeur inférieure à 18,5 kg/m2 signale une insuffisance pondérale nécessitant une surveillance nutritionnelle. Une valeur comprise entre 18,5 et 24,9 kg/m2 correspond à une corpulence normale sans risque métabolique isolé. Une valeur comprise entre 25,0 et 29,9 kg/m2 indique un surpoids devant être croisé avec la glycémie et la tension. Une valeur égale ou supérieure à 30,0 kg/m2 définit une obésité constituant un facteur de risque cardio-métabolique majeur. En présence d'une obésité associée à une glycémie élevée ou à une hypertension, une orientation médicale rapide est requise. Le suivi longitudinal sur plusieurs visites permet d'identifier une prise de poids rapide supérieure à 5 % en six mois. Toute interprétation de l'IMC doit impérativement reposer sur des tailles converties en centimètres et des poids en kilogrammes.
+
+## Article 2 : Seuils de Glycémie à Jeun et Risque Diabétique
+La glycémie à jeun mesurée en grammes par litre (g/L) évalue le risque de déséquilibre glycémique et de diabète. Une glycémie à jeun comprise entre 0,70 g/L et 1,09 g/L est considérée comme strictement normale chez l'adulte. Une glycémie inférieure à 0,70 g/L évoque une hypoglycémie pouvant nécessiter un contrôle rapide si elle est symptomatique. Une valeur comprise entre 1,10 g/L et 1,25 g/L correspond à une hyperglycémie modérée à jeun ou état de pré-diabète. Dans ce cas, le protocole recommande des mesures hygiéno-diététiques et un contrôle biologique de confirmation sous trois mois. Une glycémie à jeun égale ou supérieure à 1,26 g/L constitue un seuil d'alerte clinique pour un diabète probable. Si ce seuil est atteint sur deux visites consécutives ou associé à un IMC supérieur à 30, une consultation médicale prioritaire est déclenchée. Toute valeur brute supérieure à 5,0 g/L doit d'abord être vérifiée comme erreur d'unité potentielle en mg/dL selon le SOP-MED-03.
+
+## Article 3 : Tension Artérielle Systolique et Ajustement selon l'Âge
+La pression artérielle systolique est exprimée obligatoirement en millimètres de mercure (mmHg) dans le dossier patient. Chez l'adulte âgé de 18 à 65 ans, une tension systolique comprise entre 90 et 129 mmHg est jugée normale. Entre 130 et 139 mmHg, le patient présente une tension normale haute nécessitant un suivi préventif lors de la visite suivante. À partir de 140 mmHg chez l'adulte de 65 ans ou moins, le protocole déclenche une alerte d'hypertension artérielle. Chez le patient senior âgé de plus de 65 ans, la cible thérapeutique est légèrement assouplie selon les recommandations cliniques. Entre 140 et 149 mmHg chez un patient de plus de 65 ans, une vigilance renforcée est recommandée sans urgence immédiate. Au-delà de 150 mmHg chez le patient de plus de 65 ans, ou dès 160 mmHg quel que soit l'âge, une orientation médicale prioritaire s'impose. Une tension systolique inférieure à 90 mmHg signale une hypotension devant faire l'objet d'une vérification clinique.

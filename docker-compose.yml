@@ -1,0 +1,21 @@
+services:
+  postgres-pgvector-med:
+    image: pgvector/pgvector:pg16
+    container_name: iatos-med-pgvector
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: med_admin
+      POSTGRES_PASSWORD: med_secure_pwd_2026
+      POSTGRES_DB: iatos_med_rag
+    ports:
+      - "5434:5432"
+    volumes:
+      - pgdata_med_brief8:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U med_admin -d iatos_med_rag"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+volumes:
+  pgdata_med_brief8:
